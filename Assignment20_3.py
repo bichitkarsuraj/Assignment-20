@@ -23,8 +23,8 @@ def main():
         value = int(input(f"Enter element {i+1} :"))
         Integer_list.append(value)
     
-    tobj1 = threading.Thread(target= EvenList, args= Integer_list)
-    tobj2 = threading.Thread(target= OddList, args= Integer_list)
+    tobj1 = threading.Thread(target= EvenList, args= (Integer_list,))
+    tobj2 = threading.Thread(target= OddList, args= (Integer_list,))
 
     tobj1.start()
     tobj2.start()
